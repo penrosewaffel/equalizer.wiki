@@ -6,12 +6,15 @@ When working with stereo signals, there's a neat trick that comes into play. A s
 Here’s how you can use this concept to fine-tune (or equalize) your system:
 
 1. Set Up Your Equalizer for Normal Playback
+
 Start with your equalizer set to the standard mode. This is your baseline, where everything sounds balanced.
 
 2. Reverse the Polarity of One Speaker
+
 Flip the wiring of one speaker so that its phase is inverted. What you’ll notice is that the error (or imbalance) in the equalizer settings doubles because now the real parts are canceling each other and only the discrepancy shows up.
 
 3. Adjust the Equalizer and Undo the Polarity Reversal
+
 Correct the equalizer settings to compensate for the doubled error, and then switch the speaker back to its normal polarity.
 
 You can even take it one step further.
@@ -24,9 +27,11 @@ Now, instead of flipping polarity, shift one of the channels by 90° (or 270°),
 
 With the phase-shifted signal, make another round of adjustments. This time, the corrections should be smaller since you’re now working with the balanced imaginary part.
 
+In essence, in this way, you are fixing the phases, which you can't influence directly with ordinary IIR filters like they are found in equalizers. As it turns out, every resonance in the setup can be resolved in many ways, and some of these ways have more coherent phase.
+
 # Stereo FIR Equalizer
 
-The tool uses the audio interface to measure a test signal through a feedback loop (speakers to microphone). The output is an impulse response that inverts the system response.
+The tool presented here uses the audio interface to measure a test signal through a feedback loop (speakers to microphone). The output is an impulse response that inverts the system response.
 
 The emitted signal is then close to the ideal signal (which is what the system outputs digitally).
 
